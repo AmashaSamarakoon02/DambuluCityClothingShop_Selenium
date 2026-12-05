@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/c9f738c5-dded-438c-ad4f-7fd15c40a482
+
 # Dambulu City Clothing Shop — Java Selenium TestNG Suite
 
 Automated end-to-end UI regression test suite built with **Java 17**, **Selenium WebDriver 4.27**, **TestNG 7.11**, and **Maven** to validate core storefront interactions, UI components, navigation links, and form workflows on the [Dambulu City Clothing Shop](https://dambulu-city-clothing-shop.vercel.app) e-commerce web application.
